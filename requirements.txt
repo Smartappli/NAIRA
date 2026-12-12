@@ -7,7 +7,7 @@ langchain==1.6.0
 langchain-community==0.4.2
 
 # REST API
-fastapi==0.165.0
+fastapi==0.168.0
 uvicorn==0.55.0
 
 # GraphQL
