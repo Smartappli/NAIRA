@@ -1,6 +1,6 @@
 # Core
 Django[argon2]==6.1.4
-psycopg[binary,pool]==3.3.10
+psycopg[binary,pool]==3.3.11
 
 # Langchain
 langchain==1.7.1
